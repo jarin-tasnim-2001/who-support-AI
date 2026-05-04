@@ -19,7 +19,6 @@
 ## ⏳ Project Duration
 **4 Weeks**
 
----
 
 ## 🚀 1. Introduction
 
@@ -29,7 +28,7 @@ Handling these manually increases operational cost and response time.
 
 **Woo Support AI** is a real-time AI customer support agent designed for WooCommerce and Shopify stores. It directly integrates with store APIs to provide accurate, up-to-date responses using live product and order data.
 
----
+
 
 ## 🎯 2. Project Objectives
 
@@ -39,7 +38,7 @@ Handling these manually increases operational cost and response time.
 - Enable product search, price, stock, and availability checking  
 - Support order tracking and automation through API integration  
 
----
+
 
 ## ✨ 3. Key Features
 
@@ -49,7 +48,7 @@ Handling these manually increases operational cost and response time.
 - 🔄 Return, refund, and shipping query handling  
 - 🧠 Context-aware conversation with memory  
 
----
+
 
 ## 🛠️ 4. Technology Stack
 
@@ -59,7 +58,7 @@ Handling these manually increases operational cost and response time.
 - **Data Source:** Live store data (products, orders, inventory)  
 - **Memory:** Session-based conversation memory  
 
----
+
 
 ## ⚙️ 5. System Overview
 
@@ -70,9 +69,8 @@ Handling these manually increases operational cost and response time.
 5. AI generates accurate response  
 6. Memory stores context for follow-up  
 
----
 
-## 📅 6 to 4-Week Implementation Plan
+## 4-Week Implementation Plan
 
 ### 🔹 Week 1: Requirement Analysis & Setup
 - Finalize requirements and use cases  
@@ -84,7 +82,7 @@ Handling these manually increases operational cost and response time.
 - Requirement document  
 - Development setup  
 
----
+
 
 ### Week 2: AI Agent Development
 - Build AI chat system  
@@ -95,7 +93,7 @@ Handling these manually increases operational cost and response time.
 **Deliverables:**
 - Functional product support system  
 
----
+
 
 ### Week 3: API Integration & Automation
 - Integrate WooCommerce & Shopify APIs  
@@ -118,7 +116,7 @@ Handling these manually increases operational cost and response time.
 - Final deployed system  
 - Documentation  
 
----
+
 
 ## 📊 7. Expected Outcomes
 
@@ -127,7 +125,7 @@ Handling these manually increases operational cost and response time.
 - 🤖 Automated customer support  
 - 😊 Better customer experience  
 
----
+
 
 ## 🧩 8. Conclusion
 
@@ -135,6 +133,5 @@ Woo Support AI provides a scalable and efficient customer support solution for W
 
 By using real-time API integration and AI automation, the system delivers accurate and instant responses, reducing dependency on human agents.
 
----
 
 ## 🙏 Thank You
